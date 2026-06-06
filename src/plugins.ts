@@ -195,6 +195,16 @@ export const plugins: PluginInfoBase[] = [
     tags: ['metadata'],
   },
   {
+    repo: 'by1907047/zotero-management-bridge',
+    releases: [
+      {
+        targetZoteroVersion: '7',
+        tagName: 'latest',
+      },
+    ],
+    tags: ['attachment', 'productivity', 'developer'],
+  },
+  {
     repo: 'ChenglongMa/zoplicate',
     releases: [
       {
